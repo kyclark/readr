@@ -85,7 +85,8 @@ async fn read_along(
                 for c in String::from_utf8_lossy(&line).chars() {
                     write!(out, "{c}")?;
                     out.flush()?;
-                    sleep(Duration::from_millis((pause(c) * pace) as u64)).await;
+                    sleep(Duration::from_millis((pause(c) * pace) as u64))
+                        .await;
                 }
             }
         }
