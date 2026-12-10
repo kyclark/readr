@@ -9,6 +9,9 @@ repository = "https://github.com/kyclark/readr"
 authors = ["Ken Youens-Clark <kyclark@gmail.com>"]
 categories = ["command-line-utilities"]
 keywords = ["read", "text", "typewriter", "async"]
+# Only what building needs: the README's gif and the sample texts stay
+# in the repository (crates.io loads the README's images from GitHub).
+include = ["/src", "/README.md", "/LICENSE", "/Cargo.lock"]
 
 [dependencies]
 anyhow = "1.0.96"

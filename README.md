@@ -38,7 +38,7 @@ Options:
 
 Here it is at normal speed:
 
-<img src="assets/example.gif" width=400>
+<img src="https://raw.githubusercontent.com/kyclark/readr/main/assets/example.gif" width=400>
 
 I wrote this to explore `async` programming.
 
