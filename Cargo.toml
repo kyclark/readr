@@ -2,10 +2,13 @@
 name = "readr"
 version = "0.1.0"
 edition = "2024"
-description = "File reader"
+description = "Prints a file one character at a time, slowly enough to read along"
+readme = "README.md"
 license = "BSD-3-Clause"
 repository = "https://github.com/kyclark/readr"
 authors = ["Ken Youens-Clark <kyclark@gmail.com>"]
+categories = ["command-line-utilities"]
+keywords = ["read", "text", "typewriter", "async"]
 
 [dependencies]
 anyhow = "1.0.96"
